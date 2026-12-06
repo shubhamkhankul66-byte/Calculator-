@@ -3,7 +3,7 @@
 A desktop-based calculator built using Core Java and Java Swing.
 
 ## 📸 Screenshot
-![Calculator Screenshot](calculator.png)
+![Calculator Screenshot](IMG-20261206-WA0010.jpg)
 
 ## ✨ Features
 - Basic Operations: Addition, Subtraction, Multiplication, Division
